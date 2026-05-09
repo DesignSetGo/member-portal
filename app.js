@@ -87,8 +87,8 @@ async function renderPosts() {
             posts.forEach(function(p) {
                 var link = p.link || p.permalink || '';
                 var a = el('a', { href: link, target: '_top', rel: 'noopener', text: postTitle(p) });
-                var dateStr = p.date ? new Date(p.date).toLocaleDateString() : '';
-                var date = el('span', { class: 'muted', text: dateStr ? ' - ' + dateStr : '' });
+                var dateStr = p.date ? new Date(p.date).toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+                var date = el('span', { class: 'muted', text: dateStr });
                 list.appendChild(el('li', null, a, date));
             });
             card.appendChild(list);

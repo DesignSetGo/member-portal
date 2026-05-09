@@ -2,18 +2,45 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Account</title>
+    <title>Member portal</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+    <div class="ambient" aria-hidden="true">
+        <span class="ambient__blob ambient__blob--sage"></span>
+        <span class="ambient__blob ambient__blob--peach"></span>
+        <span class="ambient__blob ambient__blob--cream"></span>
+    </div>
     <header class="topbar">
-        <h1 class="topbar__title">Your account</h1>
-        <nav class="nav">
-            <a href="/" class="nav__link" data-route="/">Overview</a>
-            <a href="/posts" class="nav__link" data-route="/posts">Your posts</a>
-            <a href="/preferences" class="nav__link" data-route="/preferences">Preferences</a>
-        </nav>
+        <div class="topbar__shell">
+            <div class="topbar__brand">
+                <span class="topbar__monogram" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" width="32" height="32">
+                        <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                        <path d="M9 21l4-10 3 7 3-7 4 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <div class="topbar__words">
+                    <span class="topbar__title">Verdure</span>
+                    <span class="topbar__sub">Member portal</span>
+                </div>
+            </div>
+            <nav class="nav" aria-label="Sections">
+                <a href="/" class="nav__link" data-route="/">
+                    <span class="nav__dot" aria-hidden="true"></span>
+                    Overview
+                </a>
+                <a href="/posts" class="nav__link" data-route="/posts">
+                    <span class="nav__dot" aria-hidden="true"></span>
+                    Your posts
+                </a>
+                <a href="/preferences" class="nav__link" data-route="/preferences">
+                    <span class="nav__dot" aria-hidden="true"></span>
+                    Preferences
+                </a>
+            </nav>
+        </div>
     </header>
     <main id="view"></main>
     <script src="./app.js" defer></script>
