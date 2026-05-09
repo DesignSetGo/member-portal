@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "id": "account",
+  "name": "Member portal",
+  "description": "Multi-page member portal: overview, your posts, your preferences. Logged-out users see a sign-in prompt.",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "isolation": "iframe",
+  "display": { "modes": ["page"], "default": "page" },
+  "permissions": { "read": ["user", "posts"], "write": [] },
+  "runtime": { "sandbox": "strict", "external_origins": [] }
+}
